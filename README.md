@@ -36,6 +36,7 @@ List of repos related to PII detection and anonymization
 *  [Microsoft Presidio](https://github.com/microsoft/presidio)
 *  [Deduce](https://github.com/vmenger/deduce): de-identification method for Dutch medical text
 *  [pii-filter](https://github.com/HabaneroCake/pii-filter): A library for detecting, parsing, and removing personally identifiable information from strings and objects. (experimental)
+*  [presidio-redefiner](https://github.com/Jungroo-AI/presidio-redefiner): A Presidio recognizer that uses ReDefiNER, so the kinds of PII to detect are defined in a plain-English rulebook.
 
 ### Image
 
@@ -48,6 +49,7 @@ List of repos related to PII detection and anonymization
 
 ## ML models for PII detection and association
 1. [BERT transfer learning](https://github.com/arnobiomorelix/berttransferlearning)
+2. [ReDefiNER PII](https://huggingface.co/jungroo-ai/redefiner-pii): A 0.8B rule-following model with a ready-made rulebook for detecting and masking 20 kinds of personal data in text; runs on a CPU.
 
 
 ## Anonymization / Pseudonymization
