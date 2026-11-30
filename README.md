@@ -53,6 +53,7 @@ List of repos related to PII detection and anonymization
 ## Anonymization / Pseudonymization
 1. [piidetect](https://github.com/edwardcooper/piidetect): Detect and pseudoymize PII in text.
 1. [Presidio Anonymizer](https://github.com/microsoft/presidio/tree/main/presidio-anonymizer)
+1. [blackbar](https://github.com/RealAoss/blackbar): Replace emails, phone numbers, payment cards, IBANs and secrets in text with reversible placeholders before sending it to an LLM, then restore them in the answer. English and Arabic.
 
 ## Evaluation and analysis
 
