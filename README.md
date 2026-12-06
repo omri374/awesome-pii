@@ -53,6 +53,7 @@ List of repos related to PII detection and anonymization
 ## Anonymization / Pseudonymization
 1. [piidetect](https://github.com/edwardcooper/piidetect): Detect and pseudoymize PII in text.
 1. [Presidio Anonymizer](https://github.com/microsoft/presidio/tree/main/presidio-anonymizer)
+1. [RAGbase Shield](https://github.com/ragbase/ragbase-shield): Open-source (Apache-2.0) local reversible PII pseudonymization engine and Claude plugin for legal and sensitive documents.
 
 ## Evaluation and analysis
 
