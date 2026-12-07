@@ -36,6 +36,7 @@ List of repos related to PII detection and anonymization
 *  [Microsoft Presidio](https://github.com/microsoft/presidio)
 *  [Deduce](https://github.com/vmenger/deduce): de-identification method for Dutch medical text
 *  [pii-filter](https://github.com/HabaneroCake/pii-filter): A library for detecting, parsing, and removing personally identifiable information from strings and objects. (experimental)
+*  [Opami Protect](https://opami.ai): An API that finds private and sensitive data in text and hides it before an AI model reads it. The application puts the real details back in the answer.
 
 ### Image
 
